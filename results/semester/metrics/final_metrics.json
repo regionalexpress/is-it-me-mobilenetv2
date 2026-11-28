@@ -1,0 +1,46 @@
+{
+    "model": "MobileNetV2",
+    "test_loss": 0.017669115215539932,
+    "test_accuracy": 1.0,
+    "confusion_matrix": [
+        [
+            60,
+            0
+        ],
+        [
+            0,
+            30
+        ]
+    ],
+    "classification_report": {
+        "other_faces": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 60.0
+        },
+        "own_face": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 90.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 90.0
+        }
+    },
+    "classes": [
+        "other_faces",
+        "own_face"
+    ]
+}

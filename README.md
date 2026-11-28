@@ -1,6 +1,8 @@
 # Is It Me? Face classification with MobileNetV2
 
-Can a model trained on 200 photos of one person recognize them among unfamiliar faces and everyday objects? This semester project uses a MobileNetV2 backbone pretrained on ImageNet. The notebook walks through data preparation, training a binary classifier, inspecting its mistakes and fine-tuning the top layers.
+Binary image classification with MobileNetV2 transfer learning to distinguish a target face from other faces and objects. Includes a Jupyter notebook for data preparation, training, fine-tuning, and evaluation.
+
+This semester project tests whether a model trained on 200 photos of one person can recognize them among unfamiliar faces and everyday objects. It starts from ImageNet weights and inspects misclassified images before fine-tuning.
 
 [Read the notebook](notebooks/face_recognition_transfer_learning.ipynb) · [Explore the recorded results](results/semester/)
 
